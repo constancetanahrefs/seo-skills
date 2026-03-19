@@ -1,0 +1,8 @@
+{
+  "name": "seo-skills",
+  "version": "1.0.0",
+  "description": "SEO and product marketing skills powered by Ahrefs. Includes a senior product marketing advisor (/research) and a backlink opportunity finder (/find-backlink-opportunities).",
+  "requires": {
+    "mcp": ["claude.ai Ahrefs"]
+  }
+}
