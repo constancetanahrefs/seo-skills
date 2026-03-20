@@ -8,6 +8,18 @@ Claude Code skills for SEO and product marketing, powered by the [Ahrefs MCP ser
 
 A senior product marketing advisor persona. Helps with GTM strategy, positioning, messaging, copy, competitive research, and campaign review. Opinionated, direct, no fluff.
 
+### `/research [keyword]`
+
+Researches a keyword using Ahrefs and analyzes top-ranking content to inform a content brief:
+- Primary keyword metrics and parent topic identification
+- Long-tail keyword variations that can be targeted on the same page
+- Questions report (for FAQ sections and H2 ideas)
+- SERP overview and intent analysis
+- Full header structure from top 3 ranking pages
+- Content gap analysis and recommended article outline
+
+Can also pick from a `keyword-ideas.csv` pipeline file if no keyword is specified.
+
 ### `/find-backlink-opportunities [url]`
 
 Analyzes a domain, path, or URL and produces a full backlink opportunity report using Ahrefs:
@@ -18,7 +30,7 @@ Analyzes a domain, path, or URL and produces a full backlink opportunity report 
 
 ## Requirements
 
-Both skills require the **Ahrefs MCP server** to be configured in Claude Code. See [Ahrefs MCP setup](https://ahrefs.com/mcp) for instructions.
+All skills require the **Ahrefs MCP server** to be configured in Claude Code. See [Ahrefs MCP setup](https://ahrefs.com/mcp) for instructions.
 
 ## Installation
 
@@ -30,5 +42,6 @@ Both skills require the **Ahrefs MCP server** to be configured in Claude Code. S
 
 ```
 /ask-andrei review this landing page copy: [paste copy]
+/research "content marketing strategy"
 /find-backlink-opportunities ahrefs.com/blog
 ```
