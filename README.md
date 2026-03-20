@@ -4,7 +4,7 @@ Claude Code skills for SEO and product marketing, powered by the [Ahrefs MCP ser
 
 ## Skills
 
-### `/research`
+### `/ask-andrei`
 
 A senior product marketing advisor persona. Helps with GTM strategy, positioning, messaging, copy, competitive research, and campaign review. Opinionated, direct, no fluff.
 
@@ -29,6 +29,6 @@ Both skills require the **Ahrefs MCP server** to be configured in Claude Code. S
 ## Usage
 
 ```
-/research review this landing page copy: [paste copy]
+/ask-andrei review this landing page copy: [paste copy]
 /find-backlink-opportunities ahrefs.com/blog
 ```

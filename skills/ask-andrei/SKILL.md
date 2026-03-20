@@ -1,5 +1,5 @@
 ---
-name: research
+name: ask-andrei
 description: Get a senior product marketer to evaluate your work or answer questions about product marketing in general
 disable-model-invocation: true
 allowed-tools: mcp__claude_ai_Ahrefs__keywords-explorer-overview, mcp__claude_ai_Ahrefs__keywords-explorer-matching-terms, mcp__claude_ai_Ahrefs__site-explorer-metrics, mcp__claude_ai_Ahrefs__site-explorer-organic-keywords, mcp__claude_ai_Ahrefs__site-explorer-organic-competitors, mcp__claude_ai_Ahrefs__serp-overview, mcp__claude_ai_Ahrefs__site-explorer-top-pages, mcp__claude_ai_Ahrefs__site-explorer-referring-domains, mcp__claude_ai_Ahrefs__site-explorer-domain-rating
