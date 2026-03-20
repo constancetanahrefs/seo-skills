@@ -1,16 +1,12 @@
 # seo-skills
 
-Claude Code skills for SEO and product marketing, powered by the [Ahrefs MCP server](https://ahrefs.com).
+Claude Code skills for SEO research and analysis, powered by the [Ahrefs MCP server](https://ahrefs.com).
 
 ## Skills
 
-### `/ask-andrei`
-
-A senior product marketing advisor persona. Helps with GTM strategy, positioning, messaging, copy, competitive research, and campaign review. Opinionated, direct, no fluff.
-
 ### `/research [keyword]`
 
-Researches a keyword using Ahrefs and analyzes top-ranking content to inform a content brief:
+Researches a keyword using Ahrefs and analyzes top-ranking content to produce a complete content brief:
 - Primary keyword metrics and parent topic identification
 - Long-tail keyword variations that can be targeted on the same page
 - Questions report (for FAQ sections and H2 ideas)
@@ -20,9 +16,18 @@ Researches a keyword using Ahrefs and analyzes top-ranking content to inform a c
 
 Can also pick from a `keyword-ideas.csv` pipeline file if no keyword is specified.
 
+### `/trending-topics-report [domain] [country] [count]`
+
+Surfaces high-opportunity trending keywords for a domain or niche and outputs a standalone HTML report:
+- Fetches keyword candidates across matching terms, related terms, and search suggestions
+- Excludes keywords the target domain already ranks for
+- Scores each keyword by traffic potential, difficulty, recency, and global volume
+- Pulls SERP intelligence (AI overviews, video, PAA, news features) for each keyword
+- Outputs a self-contained interactive HTML file with filtering, sorting, and keyword detail modals
+
 ### `/find-backlink-opportunities [url]`
 
-Analyzes a domain, path, or URL and produces a full backlink opportunity report using Ahrefs:
+Analyzes a domain, path, or URL and produces a full backlink opportunity report:
 - Broken backlink reclamation (up to 30 opportunities)
 - Link bait content ideas (from top competitor pages by referring domains)
 - Competitor link gap analysis (pages linking to competitors but not you)
@@ -41,7 +46,7 @@ All skills require the **Ahrefs MCP server** to be configured in Claude Code. Se
 ## Usage
 
 ```
-/ask-andrei review this landing page copy: [paste copy]
 /research "content marketing strategy"
+/trending-topics-report ahrefs.com/blog us 20
 /find-backlink-opportunities ahrefs.com/blog
 ```
