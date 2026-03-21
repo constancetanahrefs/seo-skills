@@ -9,6 +9,7 @@ Exit codes:
     0 - success
     1 - keyword not found
     2 - file not found
+    3 - invalid usage (wrong number of arguments)
 """
 
 import sys
@@ -20,7 +21,7 @@ from pathlib import Path
 def main():
     if len(sys.argv) != 2:
         print("Usage: mark_keyword_selected.py \"keyword phrase\"", file=sys.stderr)
-        sys.exit(1)
+        sys.exit(3)
 
     target_keyword = sys.argv[1].strip().lower()
 
