@@ -1,6 +1,6 @@
 ---
 name: research
-description: Research a keyword using Ahrefs - find related keywords and analyze top-ranking content
+description: Use when researching a keyword for content creation — finds related keywords, analyzes top-ranking pages, and produces a full content brief with gaps and recommended outline
 argument-hint: [keyword]
 allowed-tools: Read, Write, Edit, Bash, WebFetch, mcp__claude_ai_Ahrefs__keywords-explorer-overview, mcp__claude_ai_Ahrefs__keywords-explorer-matching-terms, mcp__claude_ai_Ahrefs__serp-overview
 ---

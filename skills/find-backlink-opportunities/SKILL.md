@@ -1,6 +1,6 @@
 ---
 name: find-backlink-opportunities
-description: Ask for a domain, path or URL. Use Ahrefs to find broken backlinks, find link bait, find link gaps from competitors
+description: Use when building a backlink strategy for a domain, path, or URL — finds broken backlinks to reclaim, link bait content ideas from competitor analysis, and competitor link gap opportunities
 disable-model-invocation: true
 allowed-tools: mcp__claude_ai_Ahrefs__site-explorer-metrics, mcp__claude_ai_Ahrefs__site-explorer-organic-competitors, mcp__claude_ai_Ahrefs__site-explorer-broken-backlinks, mcp__claude_ai_Ahrefs__site-explorer-referring-domains, mcp__claude_ai_Ahrefs__site-explorer-top-pages, mcp__claude_ai_Ahrefs__site-explorer-pages-by-backlinks, mcp__claude_ai_Ahrefs__site-explorer-backlinks-stats, mcp__claude_ai_Ahrefs__site-explorer-all-backlinks, mcp__claude_ai_Ahrefs__site-explorer-domain-rating
 ---

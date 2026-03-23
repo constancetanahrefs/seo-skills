@@ -42,12 +42,12 @@ Simulated execution of each skill to surface blockers and slow steps before publ
 
 ## `/ask-andrei`
 
+> **Note:** This skill was moved to a separate repo. The entries below document improvements made during that migration pass.
+
 | Trigger | Status | Notes |
 |---------|--------|-------|
-| User asks for review/feedback | ✅ Clean | Pure reasoning, fast. |
-| User asks about a competitor | ⚠️ Previously risky | Without tool guidance, persona answered from training data (outdated). **Fixed:** `references/ahrefs-tools.md` now specifies to pull `site-explorer-metrics` for any mentioned competitor. |
-| User validates keyword strategy | ✅ Clean | Skill now instructs to cross-reference claims with `keywords-explorer-overview`. |
-| GTM planning for search | ✅ Clean | `references/ahrefs-tools.md` instructs proactive SERP validation before planning. |
+| User asks about a competitor | ✅ Fixed | Added `references/ahrefs-tools.md` specifying to pull `site-explorer-metrics` for any mentioned competitor. |
+| User validates keyword strategy | ✅ Fixed | Skill now instructs to cross-reference keyword claims with `keywords-explorer-overview`. |
 
 ---
 
@@ -60,7 +60,6 @@ Simulated execution of each skill to surface blockers and slow steps before publ
 | `find-backlink-opportunities` | Missing `country`/`date` in Step 2 | ✅ Fixed |
 | `find-backlink-opportunities` | `mode=domain` excluded subdomains | ✅ Fixed to `subdomains` |
 | `find-backlink-opportunities` | Step 5 used wrong endpoint (domains not pages) | ✅ Fixed to `site-explorer-all-backlinks` |
-| `ask-andrei` | Ahrefs tools unlisted but no usage guidance | ✅ Fixed — `references/ahrefs-tools.md` added |
 
 ---
 

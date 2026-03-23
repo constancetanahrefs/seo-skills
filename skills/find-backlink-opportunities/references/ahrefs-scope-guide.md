@@ -35,6 +35,8 @@ When calling any `site-explorer-*` tool, the `target` parameter interprets the U
 - `url_to` — the target page URL (the broken/live URL being linked to)
 - `anchor` — anchor text of the link
 - `link_type` — `dofollow` or `nofollow`
+- `domain_rating_source` — DR of the referring domain (used in backlink-level endpoints like `site-explorer-broken-backlinks` and `site-explorer-all-backlinks`)
+- `traffic_domain` — estimated monthly organic traffic of the referring domain (used in backlink-level endpoints)
 
 ## Date Format
 

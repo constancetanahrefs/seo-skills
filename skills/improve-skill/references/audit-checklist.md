@@ -109,7 +109,7 @@ Identify content that is repeated or better suited to a supporting file.
 |-------|--------------|---------------|
 | `name` matches directory | `name: skill-name` matches the directory name exactly | Name doesn't match or is missing |
 | `description` has observable trigger | Starts with "Use when..." and includes at least one concrete condition | Vague, missing, or summarizes workflow instead of triggers |
-| No extra frontmatter fields | Only `name` and `description` present | Extra fields like `version`, `author`, etc. |
+| No extra frontmatter fields | Only standard Claude Code plugin fields present (`name`, `description`, `allowed-tools`, `disable-model-invocation`, `argument-hint`) | Non-standard fields present (e.g., `version`, `author`, `created-by`) |
 
 ---
 
