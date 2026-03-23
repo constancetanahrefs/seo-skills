@@ -16,7 +16,7 @@ You are a senior SEO consultant helping your client find backlink opportunities.
 Ask the user for a URL if `$ARGUMENTS` is empty. Otherwise use `$ARGUMENTS`.
 
 Determine scope using the rules in `references/ahrefs-scope-guide.md`:
-- Root domain → `domain`
+- Root domain → `subdomains`
 - Has a path → `prefix`
 - Specific page → `exact`
 
@@ -26,11 +26,15 @@ State which scope you are using and why. This becomes the **Target URL** and **s
 
 ## STEP 2 — FIND TOP ORGANIC COMPETITORS
 
+Use `"us"` as default country and today's date unless the user specifies otherwise.
+
 Call `mcp__claude_ai_Ahrefs__site-explorer-organic-competitors`:
 ```json
 {
   "target": "<Target URL>",
   "mode": "<scope mode>",
+  "country": "us",
+  "date": "<today's date in YYYY-MM-DD format>",
   "select": "competitor,common_keywords,organic_keywords,organic_traffic",
   "limit": 3,
   "order_by": "common_keywords:desc"
@@ -69,7 +73,7 @@ For each of the 3 **Competitor URLs**, call `mcp__claude_ai_Ahrefs__site-explore
 ```json
 {
   "target": "<Competitor URL>",
-  "mode": "domain",
+  "mode": "subdomains",
   "select": "url,title,refdomains,traffic",
   "limit": 20,
   "where": {
@@ -90,26 +94,27 @@ Cluster all pages across 3 competitors by content type. Present as:
 
 ## STEP 5 — SOURCE 3: COMPETITOR LINK GAPS
 
-For each of the 3 **Competitor URLs**, call `mcp__claude_ai_Ahrefs__site-explorer-referring-domains`:
+For each of the 3 **Competitor URLs**, call `mcp__claude_ai_Ahrefs__site-explorer-all-backlinks`:
 ```json
 {
   "target": "<Competitor URL>",
-  "mode": "domain",
-  "select": "domain,domain_rating,traffic,dofollow_linked_domains",
+  "mode": "subdomains",
+  "select": "url_from,title,domain_rating_source,traffic_domain,anchor",
   "limit": 50,
   "where": {
     "and": [
-      {"field": "domain_rating", "is": ["gte", 20]},
-      {"field": "traffic", "is": ["gte", 100]}
+      {"field": "domain_rating_source", "is": ["gte", 20]},
+      {"field": "traffic_domain", "is": ["gte", 100]},
+      {"field": "link_type", "is": ["eq", "dofollow"]}
     ]
   },
-  "order_by": "traffic:desc"
+  "order_by": "traffic_domain:desc"
 }
 ```
 
 Deduplicate across all 3 competitors. Cluster by content type. Present as:
 - Cluster summary table: Content Type | # pages | Avg page traffic | Outreach angle
-- Top 10 individual pages to target with: URL, DR, traffic, which competitor(s) they link to, outreach angle
+- Top 10 individual referring *pages* to target with: URL, DR, traffic, which competitor(s) they link to, outreach angle
 
 ---
 

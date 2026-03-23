@@ -6,12 +6,12 @@ When calling any `site-explorer-*` tool, the `target` parameter interprets the U
 
 | Mode | Example Input | What it covers |
 |------|--------------|----------------|
-| `domain` | `ahrefs.com` | Entire domain including subdomains |
+| `subdomains` | `ahrefs.com` | Entire domain including subdomains |
 | `prefix` | `ahrefs.com/blog` | All URLs under that path |
 | `exact` | `ahrefs.com/blog/seo-tips` | That single URL only |
 
 **How to determine scope:**
-- Root domain only (no path) → use `domain`
+- Root domain only (no path) → use `subdomains`
 - Has a path (e.g. `/blog`) → use `prefix`
 - Specific page URL → use `exact`
 
@@ -23,7 +23,7 @@ When calling any `site-explorer-*` tool, the `target` parameter interprets the U
 {"field": "domain_rating", "is": ["gte", 20]}
 {"field": "traffic", "is": ["gte", 100]}
 {"and": [{"field": "domain_rating", "is": ["gte", 20]}, {"field": "traffic", "is": ["gte", 100]}]}
-{"or": [filter1, filter2]}
+{"or": [{"field": "domain_rating", "is": ["gte", 50]}, {"field": "traffic", "is": ["gte", 500]}]}
 ```
 
 ## Common Fields
