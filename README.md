@@ -37,6 +37,20 @@ Analyzes a domain, path, or URL and produces a full backlink opportunity report:
 
 All skills require the **Ahrefs MCP server** to be configured in Claude Code. See [Ahrefs MCP setup](https://ahrefs.com/mcp) for instructions.
 
+## Skill Structure
+
+Each skill follows this layout:
+
+```
+skill-name/
+├── SKILL.md              # Core instructions (<500 lines)
+├── scripts/              # Python/Bash CLIs for file operations
+├── references/           # Ahrefs schemas, cheatsheets, scope guides
+└── assets/               # Output templates and static files
+```
+
+`SKILL.md` is the entry point. References and assets are linked from within `SKILL.md` using relative paths.
+
 ## Installation
 
 ```
